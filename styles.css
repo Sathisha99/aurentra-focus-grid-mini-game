@@ -1,0 +1,382 @@
+/* ======================================================
+   Aurentra Focus Grid - CSS
+   Calm, premium, minimal design inspired by Aurentra
+   ====================================================== */
+
+
+/* -------------------------
+   1. GLOBAL STYLES
+------------------------- */
+
+:root {
+    --background: #f6f1ea;
+    --card-background: #ffffff;
+    --text: #2e2e2e;
+    --muted-text: #6f6f6f;
+
+    --accent: #4f6f7a;
+    --accent-dark: #3d5861;
+    --secondary: #c7a76c;
+
+    --success: #3e7c59;
+    --error: #a94442;
+
+    --border: #ddd4c8;
+    --shadow: 0 10px 30px rgba(46, 46, 46, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+
+/* -------------------------
+   2. MAIN LAYOUT
+------------------------- */
+
+.app-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 42px;
+    letter-spacing: 1px;
+    color: var(--text);
+}
+
+.tagline {
+    margin-top: 10px;
+    font-size: 18px;
+    color: var(--muted-text);
+}
+
+
+/* -------------------------
+   3. SCREENS
+------------------------- */
+
+.screen {
+    display: none;
+}
+
+.active-screen {
+    display: block;
+}
+
+.card {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 32px;
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+.card p {
+    line-height: 1.6;
+    color: var(--muted-text);
+}
+
+
+/* -------------------------
+   4. FORM ELEMENTS
+------------------------- */
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--accent);
+}
+
+
+/* -------------------------
+   5. BUTTONS
+------------------------- */
+
+button {
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.primary-button {
+    margin-top: 20px;
+    padding: 14px 24px;
+    background: var(--accent);
+    color: #ffffff;
+}
+
+.primary-button:hover {
+    background: var(--accent-dark);
+}
+
+.secondary-button {
+    margin-top: 16px;
+    padding: 12px 20px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+
+.secondary-button:hover {
+    background: rgba(79, 111, 122, 0.08);
+}
+
+
+/* -------------------------
+   6. MESSAGES
+------------------------- */
+
+.message {
+    min-height: 24px;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+.success-message {
+    color: var(--success);
+}
+
+.error-message {
+    color: var(--error);
+}
+
+
+/* -------------------------
+   7. GAME SCREEN
+------------------------- */
+
+.game-top-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.game-top-bar div {
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.target-card {
+    text-align: center;
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+}
+
+.target-card p {
+    margin: 0;
+    color: var(--muted-text);
+}
+
+.target-card h2 {
+    margin: 8px 0 0;
+    color: var(--accent);
+}
+
+
+/* -------------------------
+   8. PUZZLE GRID
+------------------------- */
+
+.puzzle-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.puzzle-piece {
+    min-height: 110px;
+    font-size: 42px;
+    background: var(--card-background);
+    border: 2px solid var(--border);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.puzzle-piece:hover {
+    border-color: var(--accent);
+    background: #faf7f2;
+}
+
+
+/* Puzzle piece colour classes */
+
+.piece-blue {
+    color: #4f6f7a;
+}
+
+.piece-gold {
+    color: #c7a76c;
+}
+
+.piece-stone {
+    color: #77736d;
+}
+
+.piece-green {
+    color: #3e7c59;
+}
+
+.piece-red {
+    color: #a94442;
+}
+
+.piece-purple {
+    color: #735d78;
+}
+
+
+/* -------------------------
+   9. RESULT SCREEN
+------------------------- */
+
+.final-score {
+    font-size: 22px;
+    color: var(--text) !important;
+}
+
+#final-score {
+    font-weight: bold;
+    color: var(--accent);
+}
+
+
+/* -------------------------
+   10. SCOREBOARD
+------------------------- */
+
+.scoreboard-section {
+    margin-top: 40px;
+    padding: 28px;
+    background: var(--card-background);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.scoreboard-section h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.scoreboard-info {
+    text-align: center;
+    color: var(--muted-text);
+}
+
+.scoreboard-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.scoreboard-table th,
+.scoreboard-table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.scoreboard-table th {
+    background: #efe7dc;
+    color: var(--text);
+}
+
+.scoreboard-table tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* -------------------------
+   11. RESPONSIVE DESIGN
+------------------------- */
+
+@media (max-width: 700px) {
+    .app-header h1 {
+        font-size: 32px;
+    }
+
+    .tagline {
+        font-size: 16px;
+    }
+
+    .game-top-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .puzzle-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .puzzle-piece {
+        min-height: 95px;
+        font-size: 36px;
+    }
+
+    .card {
+        padding: 24px;
+    }
+}
